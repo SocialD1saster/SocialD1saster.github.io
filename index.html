@@ -1,2 +1,326 @@
-<header>Diegooo</header>
-<h1>Holaaaaaa</h1>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Game Designer, Animator and Programmer Portfolio">
+    <meta name="author" content="Your Name">
+
+    <title>Your Name | Game Designer & Programmer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">PORTFOLIO<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+                <p class="eyebrow">GAME DESIGNER / ANIMATOR / PROGRAMMER</p>
+
+                <h1>
+                    Creating Worlds.<br>
+                    Building Experiences.
+                </h1>
+
+                <p class="hero-description">
+                    I'm a Game Designer, Animator and Programmer
+                    passionate about creating interactive experiences,
+                    developing gameplay systems and bringing ideas to life.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        Explore My Work
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-placeholder">
+                    <span>YOUR ARTWORK HERE</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section container" id="about">
+
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
+                <div>
+                    <h3>Designing. Animating. Programming.</h3>
+
+                    <p>
+                        I am a Game Design graduate with a minor in
+                        Animation. My interests include game development,
+                        interactive systems, technical art and digital
+                        storytelling.
+                    </p>
+
+                    <p>
+                        I enjoy experimenting with different game engines,
+                        developing prototypes and collaborating with
+                        multidisciplinary teams to create engaging
+                        experiences.
+                    </p>
+
+                    <a href="assets/files/resume.pdf"
+                       class="text-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View My Resume →
+                    </a>
+                </div>
+
+                <div class="about-details">
+                    <div>
+                        <span>Education</span>
+                        <strong>B.S. Game Design</strong>
+                    </div>
+
+                    <div>
+                        <span>Minor</span>
+                        <strong>Animation</strong>
+                    </div>
+
+                    <div>
+                        <span>University</span>
+                        <strong>DePaul University</strong>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="section container" id="projects">
+
+            <div class="section-heading">
+                <p class="eyebrow">SELECTED WORK</p>
+                <h2>My Projects</h2>
+                <p>Explore some of my creative and technical work.</p>
+            </div>
+
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="game">Games</button>
+                <button class="filter-btn" data-filter="animation">Animation</button>
+                <button class="filter-btn" data-filter="programming">Programming</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card" data-category="game">
+                    <div class="project-image">
+                        <img src="assets/images/project-1.jpg"
+                             alt="Game project preview">
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-type">GAME DESIGN</span>
+                        <h3>Project One</h3>
+                        <p>
+                            A description of your game, its mechanics
+                            and your contributions.
+                        </p>
+                        <a href="#" class="text-link">View Project →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="animation">
+                    <div class="project-image">
+                        <img src="assets/images/project-2.jpg"
+                             alt="Animation project preview">
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-type">ANIMATION</span>
+                        <h3>Project Two</h3>
+                        <p>
+                            Describe your animation, visual style
+                            and production process.
+                        </p>
+                        <a href="#" class="text-link">View Project →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="programming">
+                    <div class="project-image">
+                        <img src="assets/images/project-3.jpg"
+                             alt="Programming project preview">
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-type">PROGRAMMING</span>
+                        <h3>Project Three</h3>
+                        <p>
+                            Explain the systems, tools or technical
+                            solutions you developed.
+                        </p>
+                        <a href="#" class="text-link">View Project →</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="section container" id="skills">
+
+            <div class="section-heading">
+                <p class="eyebrow">MY TOOLKIT</p>
+                <h2>Technical Skills</h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-group">
+                    <h3>Game Engines</h3>
+                    <p>Unreal Engine</p>
+                    <p>Unity</p>
+                    <p>Godot</p>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Programming</h3>
+                    <p>Python</p>
+                    <p>C#</p>
+                    <p>JavaScript</p>
+                    <p>GDScript</p>
+                </div>
+
+                <div class="skill-group">
+                    <h3>3D & Animation</h3>
+                    <p>Blender</p>
+                    <p>Maya</p>
+                    <p>Twinmotion</p>
+                    <p>Photogrammetry</p>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Creative Software</h3>
+                    <p>Adobe Creative Suite</p>
+                    <p>DaVinci Resolve</p>
+                    <p>Krita</p>
+                    <p>Aseprite</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="section container" id="experience">
+
+            <div class="section-heading">
+                <p class="eyebrow">MY BACKGROUND</p>
+                <h2>Experience & Education</h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2026</span>
+                    <h3>Programmer Intern</h3>
+                    <h4>Sports Media Inc.</h4>
+                    <p>
+                        Developed game systems, blueprints and
+                        dynamic environments. Worked with simulation
+                        databases and gameplay-related projects.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2022 – 2026</span>
+                    <h3>Bachelor of Science in Game Design</h3>
+                    <h4>DePaul University</h4>
+                    <p>
+                        Minor in Animation. Global DePaul Scholar
+                        and Dean's List recipient.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section container contact-section" id="contact">
+
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Have a Project in Mind?</h2>
+
+                <p>
+                    I'm always interested in exploring new opportunities,
+                    collaborations and creative projects.
+                </p>
+            </div>
+
+            <a href="mailto:your-email@example.com"
+               class="btn primary-btn">
+                Get In Touch
+            </a>
+
+            <div class="social-links">
+                <a href="https://github.com/YOUR_USERNAME"
+                   target="_blank"
+                   rel="noopener noreferrer">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/YOUR_USERNAME/"
+                   target="_blank"
+                   rel="noopener noreferrer">LinkedIn</a>
+
+                <a href="https://YOUR_USERNAME.itch.io"
+                   target="_blank"
+                   rel="noopener noreferrer">itch.io</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+        <p>Designed and developed with HTML, CSS & JavaScript.</p>
+    </footer>
+
+</body>
+</html>
